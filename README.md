@@ -25,4 +25,4 @@ Desarrollo backends en Java, frontends en TypeScript/React y algo de análisis d
 | [Aeroplan](https://github.com/PK4210/aeroplan) 🔒 | Gestión de empresas de fumigación aérea: vuelos, pilotos, flota y cobros | Java, Spring Boot, Next.js |
 | [AutoStock](https://github.com/PK4210/autostock) 🔒 | Plataforma multi-negocio para casas de repuestos, con facturación electrónica SIFEN | Java, Spring Boot, Next.js |
 
-🔒 = código privado; el repositorio muestra qué hace el sistema, sus funciones y su arquitectura.
+🔒 = código privado; el repositorio muestra qué hace el sistema, sus funciones, su arquitectura y demos en video.
