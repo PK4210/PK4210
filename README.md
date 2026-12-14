@@ -3,7 +3,7 @@
 Recent engineering graduate from the **Faculty of Engineering — Universidad Nacional de Itapúa** (Paraguay).
 I build backends in Java, frontends in TypeScript/React, and do some data analysis in Python.
 
-- 🎓 Thesis: comparing **Dijkstra, A\* and Bellman-Ford** for routes that avoid potholes → [see repo](https://github.com/PK4210/pothole-aware-routing)
+- 🎓 Thesis: comparing **Dijkstra, A\* and Bellman-Ford** for routes that avoid potholes → [see repo](https://github.com/PK4210/mtfg_fiuni_comparativa_de_algoritmos_baches_)
 - 🛠️ Currently working on: cloud management systems for real businesses (agricultural aviation and auto parts)
 
 ## Tech
@@ -23,6 +23,6 @@ I build backends in Java, frontends in TypeScript/React, and do some data analys
 | --- | --- | --- |
 | [Aeroplan](https://github.com/PK4210/aeroplan) 🔒 | Management system for crop-dusting companies: flights, pilots, fleet and billing | Java, Spring Boot, Next.js |
 | [AutoStock](https://github.com/PK4210/autostock) 🔒 | Multi-tenant platform for auto parts stores, with SIFEN electronic invoicing | Java, Spring Boot, Next.js |
-| [Pothole-aware routing](https://github.com/PK4210/pothole-aware-routing) | Undergraduate thesis: OpenStreetMap routing weighted by pothole severity | Python, OSMnx |
+| [Routing algorithms vs. potholes](https://github.com/PK4210/mtfg_fiuni_comparativa_de_algoritmos_baches_) | Undergraduate thesis: OpenStreetMap routing weighted by pothole severity | Python, OSMnx |
 
 🔒 = private source code; the repository shows what the system does, its features, architecture and video demos.
